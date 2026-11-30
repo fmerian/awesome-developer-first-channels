@@ -230,26 +230,14 @@ Sorted by Domain Ratings, as measured by [Ahrefs](https://ahrefs.com/website-aut
 * [Microlaunch](https://microlaunch.net) (43)
 * [openalternative.co](https://openalternative.co/) ![open-source](https://img.shields.io/badge/open--source-black) (40)
 * [Open Source Alternative To](https://www.opensourcealternative.to/submit) ![open-source](https://img.shields.io/badge/open--source-black) (39)
+* [launchweek.dev](https://launchweek.dev/home) (37)
 * [Firsto.co](https://firsto.co/projects/submit) (34)
-* [launchweek.dev](https://launchweek.dev/home) (29)
+* [oss.gallery](https://oss.gallery/) ![open-source](https://img.shields.io/badge/open--source-black) (32) 
 * [Awesome AI Directory](https://awesomeai.cc/) (28)
 * [early.tools](https://www.early.tools/submit) (24) ![beta-releases](https://img.shields.io/badge/beta--releases-black)
 * [Build your DXP](https://buildyourdxp.com/contribute) (16)
 
 * [Airport](https://airport.community/submit/) ![beta-releases](https://img.shields.io/badge/beta--releases-black)
-* [Curations](https://www.curations.tech/?category=development)
-* [Devlightful](https://devlightful.dev/)
-* [DevTool.io](https://devtool.io/)
-* [EveryDev.ai](https://www.everydev.ai/tools)
-* [Find Dev Tools](https://finddev.tools/submit)
-* [FreeStuffDev](https://freestuff.dev/submit)
-* [Open Source Builders](https://opensource.builders/requests) ![open-source](https://img.shields.io/badge/open--source-black)
-* [Open Source Marketplace](https://atlas.scoutflo.com/) ![open-source](https://img.shields.io/badge/open--source-black)
-* [Open Source Software](https://osssoftware.org/) ![open-source](https://img.shields.io/badge/open--source-black)
-* [oss.gallery](https://oss.gallery/) ![open-source](https://img.shields.io/badge/open--source-black)
-* [SaaSHub](https://www.saashub.com/submit)
-* [StackShare](https://stackshare.io/)
-* [Stackradar](https://www.stackradar.co/submit-a-product)
 
 ### publications
 
