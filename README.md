@@ -227,6 +227,7 @@ Sorted by Domain Ratings, as measured by [Ahrefs](https://ahrefs.com/website-aut
 * [Tool Finder](https://toolfinder.co/submit-your-tool) (62)
 * [AI Tools Directory](https://www.whalesync.com/tools/ai-directory) (58)
 * [DevHunt](https://devhunt.org/) (58)
+* [TheDevToolsDir](https://thedevtoolsdir.com/submit/) (58)
 * [Microlaunch](https://microlaunch.net) (43)
 * [openalternative.co](https://openalternative.co/) ![open-source](https://img.shields.io/badge/open--source-black) (40)
 * [Open Source Alternative To](https://www.opensourcealternative.to/submit) ![open-source](https://img.shields.io/badge/open--source-black) (39)
