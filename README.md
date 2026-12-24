@@ -237,6 +237,7 @@ Sorted by Domain Ratings, as measured by [Ahrefs](https://ahrefs.com/website-aut
 * [Awesome AI Directory](https://awesomeai.cc/) (28)
 * [early.tools](https://www.early.tools/submit) (24) ![beta-releases](https://img.shields.io/badge/beta--releases-black)
 * [Build your DXP](https://buildyourdxp.com/contribute) (16)
+* [FinderLaunch](https://finderlaunch.com/submit) (8)
 
 * [Airport](https://airport.community/submit/) ![beta-releases](https://img.shields.io/badge/beta--releases-black)
 
