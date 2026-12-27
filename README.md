@@ -229,6 +229,7 @@ Sorted by Domain Ratings, as measured by [Ahrefs](https://ahrefs.com/website-aut
 * [AI Tools Directory](https://www.whalesync.com/tools/ai-directory) (58)
 * [DevHunt](https://devhunt.org/) (58)
 * [Microlaunch](https://microlaunch.net) (43)
+* [RankInPublic](https://rankinpublic.xyz) (55) — free listing + keyless Agent API (`POST /api/agent/submit`, `/llms.txt`)
 * [openalternative.co](https://openalternative.co/) ![open-source](https://img.shields.io/badge/open--source-black) (40)
 * [Open Source Alternative To](https://www.opensourcealternative.to/submit) ![open-source](https://img.shields.io/badge/open--source-black) (39)
 * [launchweek.dev](https://launchweek.dev/home) (37)
