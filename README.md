@@ -273,6 +273,7 @@ Sorted by Domain Ratings, as measured by [Ahrefs](https://ahrefs.com/website-aut
 * [Stack Overflow](https://stackoverflow.com/)
   * [Open Source Stack Exchange](https://opensource.stackexchange.com/) ![open-source](https://img.shields.io/badge/open--source-black)
   * [Software Recommendations Stack Exchange](https://softwarerecs.stackexchange.com/)
+* [UseAITools.me](https://useaitools.me/developers/)
 * [XDA Developers](https://www.xda-developers.com/)
 
 [↑ back to top](#contents)
